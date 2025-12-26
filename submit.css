@@ -1,0 +1,48 @@
+css
+body {
+    background-image: url('../klu1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 40px;
+}
+
+.message-box {
+    background-color: rgba(255,255,255,0.85);
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+button {
+    background-color: #6e9cab;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a8c9a;
+}
+
+footer {
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    padding: 10px;
+}
